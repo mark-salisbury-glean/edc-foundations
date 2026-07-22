@@ -229,10 +229,10 @@ const COURSE = {
     /* ---- M1 ---- */
     { id:'m1', kicker:'Module 1', title:'What is Glean?', blocks:[
       {t:'p', class:'lead', html:"Glean is <strong>Work AI for all</strong>. It connects to your company's knowledge, helps you find trusted answers, and helps automate work — all grounded in your organization's real context."},
-      {t:'p', html:"Think of Glean as a single place to search across every tool your company uses, get AI answers backed by real sources, and draft content informed by your organization's actual knowledge. One trainer calls it <em>“a company's Jarvis”</em> — an expert assistant that knows your role and only ever shows you what you're allowed to see."},
+      {t:'p', html:"Think of Glean as a single place to search across every tool your company uses, get AI answers backed by real sources, and draft content informed by your organization's actual knowledge. One trainer calls it <em>“a company's Jarvis”</em> — an expert assistant that knows your role and <strong>only ever shows you what you're allowed to see</strong>."},
       {t:'callout', v:'info', ct:'🎯 Two sides of the value', html:"Glean helps people <em>find what they need</em> and then <em>do something useful with it</em>."},
       {t:'h', html:'The System of Context'},
-      {t:'p', html:"Glean understands who you are, your relationships to colleagues, what you work on, and what you're allowed to see — then brings that together with content scattered across your tools. It ships with <strong>100+ out-of-the-box connectors</strong> and a knowledge graph that maps <strong>60+ signals</strong> about people, projects, and relationships."},
+      {t:'p', html:"Glean understands who you are, your relationships to colleagues, what you work on, and what you're allowed to see — then brings that together with content scattered across your tools. It connects to the tools your company already uses and learns how your people, projects, and work relate, so what you get back is tailored to you instead of generic."},
       {t:'h', html:'What does Glean offer?'},
       {t:'pillars', items:[
         {c:'s', h:'Search', p:'Find information across all your systems from one search bar. Results are tailored to you.'},
@@ -257,21 +257,21 @@ const COURSE = {
       {t:'h', html:'Two layers of context'},
       {t:'acc', items:[
         {head:'Enterprise Knowledge Graph — your company\'s collective context',
-         body:"<p>Glean's understanding of your whole organization. It maps relationships between <em>content</em> (docs, messages, tickets), <em>people</em> (who created what, who's an expert), and <em>activity</em> (what's been recently viewed, edited, shared). It knows which documents are authoritative and which are stale.</p>"},
+         body:"<p>Glean's understanding of your whole organization. It maps relationships between <em>content</em> (docs, messages, tickets), <em>people</em> (who created what, who's an expert), and <em>activity</em> (what's been recently viewed, edited, shared). It infers who's an expert from who authors and updates material on a topic and who others turn to — not from job titles. It also knows which documents are authoritative and which are stale.</p>"},
         {head:'Personal Graph — your individual context',
          body:"<p>A layer on top that makes Glean feel tailored to <em>you</em> — based on what you access, who you collaborate with, and the projects you're on. Two people searching the same term can see different rankings. It never shares your activity with others and always respects permissions.</p>"}
       ]},
       {t:'h', html:'Where does the knowledge come from?'},
-      {t:'p', html:"Glean connects across the systems your company already uses — <strong>100+ connectors</strong> — so you don't change where you work:"},
+      {t:'p', html:"Glean connects across the systems your company already uses — <strong>100+ connectors are available</strong>, and your organization may have any number of them turned on — so you don't change where you work:"},
       {t:'grid', items:[
-        {ic:'💬', h:'Communication', p:'Slack, Teams, Gmail, Zoom'},
-        {ic:'📄', h:'Docs & Wikis', p:'Google Drive, Confluence, SharePoint, Notion'},
-        {ic:'🛠️', h:'Engineering', p:'GitHub, Jira, GitLab, Linear'},
-        {ic:'📈', h:'Sales & CRM', p:'Salesforce, HubSpot, Gong'},
-        {ic:'🎓', h:'HR & Learning', p:'Workday, Greenhouse, ServiceNow'},
-        {ic:'📅', h:'Calendar', p:'Google Calendar, Outlook'}
+        {ic:'💬', h:'Communication', p:'Chat, messaging, and meetings'},
+        {ic:'📄', h:'Docs & files', p:'Cloud document and file storage'},
+        {ic:'✅', h:'Project management', p:'Task and project trackers'},
+        {ic:'📧', h:'Email & calendar', p:'Your email and calendar'}
       ]},
+      {t:'callout', v:'info', ct:'Which systems are connected?', html:"Your organization chooses which of these are turned on. Check with your Tech team to see what's live today and what's planned next."},
       {t:'callout', v:'info', ct:'🔒 Permissions, always', html:"Results are filtered to what <em>you</em> personally have access to. Glean mirrors your existing permissions — it never surfaces something you couldn't already open."},
+      {t:'callout', v:'info', ct:'👁️ Are admins watching what I do?', html:"No. Glean only ever surfaces what you already have permission to see, and being a Glean admin does <em>not</em> let anyone read your private or permissioned files through Glean unless they already had access in the original app. Admins see adoption stats — like how many people are searching and chatting — not the contents of your work. (Security and compliance teams may have a separate, limited tool that shows only high-level metadata, never your document contents.)"},
       {t:'kc', q:'True or False: the Knowledge Graph only indexes documents and ignores relationships between people and activity.', correct:1,
         options:['True','False'],
         good:'Correct — it maps relationships between content, people, AND activity.',
@@ -283,7 +283,7 @@ const COURSE = {
       {t:'h', html:'Signing in for the first time'},
       {t:'ol', items:[
         'Sign in at <a href="https://app.glean.com" target="_blank" rel="noopener">app.glean.com</a> with your work email (usually SSO).',
-        'Install the <a href="https://docs.glean.com/user-guide/apps/installing-the-browser-extension" target="_blank" rel="noopener">browser extension</a> so Glean is everywhere you work.',
+        'Optionally, install the <a href="https://docs.glean.com/user-guide/apps/installing-the-browser-extension" target="_blank" rel="noopener">browser extension</a> so Glean is handy across your browser — you can always add it later.',
         'Open a new tab, try a search, then try chatting with Glean.'
       ]},
       {t:'callout', v:'tip', ct:'💡 Pro tip', html:"If you have a question about how to <em>use</em> Glean — Glean it. Glean has context on its own product."},
@@ -292,18 +292,17 @@ const COURSE = {
         {ic:'🎯', h:'Find a specific thing', p:'You know a doc, person, or ticket exists — you just need to locate it.'},
         {ic:'🔍', h:'Explore a topic', p:'You want context and need to see what\'s out there.'}
       ]},
-      {t:'p', html:"Glean Search looks across <strong>all</strong> connected sources at once — no more hopping between Slack, Drive, Confluence, and Jira."},
+      {t:'p', html:"Glean Search looks across <strong>all</strong> connected sources at once — no more hopping between your email, your chat tool, your document storage, and your project tracker."},
       {t:'h', html:'Power features'},
       {t:'acc', items:[
         {head:'Filters & facets', body:'<p>Narrow by recency, author, document type, or data source to go from a huge result set to something targeted fast.</p>'},
-        {head:'Pinning', body:'<p>Pin a document so the official version consistently surfaces first for a given search term.</p>'},
-        {head:'Verification', body:"<p>Ask a content owner to confirm a doc is current. Deprecating a doc doesn't delete it — it just tells Glean to rank it lower as a source of truth.</p>"}
+        {head:'Pinning', body:'<p>Pin a document so the official version consistently surfaces first for a given search term.</p>'}
       ]},
       {t:'callout', v:'tip', ct:'✅ When to use Search vs Chat', html:"When you want a <em>list of results</em> to filter through, Search is usually better. When you want a synthesized <em>answer</em>, use Assistant (next module)."},
-      {t:'kc', q:'When you "deprecate" a document through verification, what happens?', correct:1,
-        options:['The document is permanently deleted','Glean ranks it lower as a source of truth but does not delete it','It is hidden from all users','Only the owner can see it'],
-        good:'Right — deprecating lowers its ranking; it is not deleted.',
-        bad:"Deprecating doesn't delete or hide the doc — it tells Glean to rank it lower."}
+      {t:'kc', q:'What do Search filters and facets help you do?', correct:1,
+        options:['Permanently delete old documents','Narrow a large result set by recency, author, type, or source','Share results with your whole team','Change who is allowed to see a document'],
+        good:'Right — filters narrow a big result set down fast.',
+        bad:'Filters narrow results by recency, author, type, or source so you find things faster.'}
     ]},
 
     /* ---- M4 ---- */
@@ -316,14 +315,14 @@ const COURSE = {
         {head:'📝 Canvas', body:'<p>A drafting space inside Assistant. Edit directly, highlight sections for targeted AI revision, and export to Docs or email — all while Glean keeps your enterprise context.</p>'},
         {head:'🏷️ Tagging people & docs', body:'<p>Tag a person or document with @ to pull in relevant context. Tagging a person does <strong>not</strong> notify them.</p>'},
         {head:'📁 File upload', body:"<p>Attach a file to analyze in the chat. Uploading does <strong>not</strong> index it company-wide — it lives only in that chat session.</p>"},
-        {head:'🤖 Model selection', body:'<p>Choose the AI model powering a conversation — GPT, Claude, Gemini, and more — right inside Glean. By default Glean picks the best model for you.</p>'}
+        {head:'🤖 Model selection', body:'<p>Choose the AI model powering a conversation from the options your organization has enabled. Organizations decide which models to turn on based on things like cost, data agreements, and capability, so the available models can differ from one organization to the next. By default, Glean picks a strong model for you.</p>'}
       ]},
       {t:'h', html:'Getting great results'},
       {t:'p', html:"You don't need a perfect prompt — think of it like coaching an eager coworker."},
       {t:'grid', items:[
         {ic:'🎯', h:'Give it a goal', p:'Summarize, analyze, draft, compare, research.'},
         {ic:'📚', h:'Give it context', p:'@-tag docs or people, or describe the situation.'},
-        {ic:'📋', h:'Specify the output', p:'Bullets, a table, an email, a Slack message.'},
+        {ic:'📋', h:'Specify the output', p:'Bullets, a table, an email, a Teams message.'},
         {ic:'🔄', h:'Iterate', p:'Ask follow-ups. Paraphrase if the first try misses.'}
       ]},
       {t:'callout', v:'tip', ct:'💡 Great starter prompt', html:"Try: <em>“Provide a table with 5 getting-started prompts based on my role.”</em> Glean tailors it using your personal context."},
@@ -340,12 +339,12 @@ const COURSE = {
       {t:'callout', v:'info', ct:'What happens with feedback?', html:"It's product feedback to Glean's team — it does <em>not</em> train a model on your company's data."},
       {t:'h', html:'Where to get help'},
       {t:'grid', items:[
-        {ic:'💬', h:'Your internal channel', p:'Ask in your company\'s Glean Slack/Teams channel.'},
-        {ic:'📖', h:'docs.glean.com', p:'Official help docs for end users.'},
-        {ic:'🌐', h:'Gleaniverse', p:'Community — register with your work email.'}
+        {ic:'🎫', h:'EDC Help Desk', p:'Questions or issues? Email HelpDesk@edc.org or call 617-618-2222.'},
+        {ic:'🧑‍🤝‍🧑', h:'AI Community of Practice', p:'Connect with other EDC Glean users in the AI COP group.'},
+        {ic:'📖', h:'docs.glean.com', p:'Official Glean help docs for end users.'}
       ]},
       {t:'h', html:'The one habit that matters most'},
-      {t:'callout', v:'tip', ct:'✨ Try Gleaning it first', html:"Next time you have a work question, make Glean your first stop before Slack or email. That single habit is where the value compounds."},
+      {t:'callout', v:'tip', ct:'✨ Try Gleaning it first', html:"Next time you have a work question, make Glean your first stop before Teams or email. That single habit is where the value compounds."},
       {t:'p', html:"When you're ready, take the short assessment to complete the module."}
     ]}
   ],
@@ -361,8 +360,6 @@ const COURSE = {
         options:['10+','25+','50+','100+']},
       {q:'What does the Personal Graph do?', correct:0,
         options:['Personalizes your experience based on your work and collaborations','Shows your public profile to the company','Tracks your productivity metrics','Gives you personal file storage']},
-      {q:'What does "verification" in Glean Search let you do?', correct:1,
-        options:['Delete documents from the index','Ask a content owner to confirm a document is still a source of truth','Verify your own identity','Lock a document from editing']},
       {q:'When you tag a person in Glean Assistant, what happens?', correct:2,
         options:['They get a notification','They are added to a meeting invite','Glean pulls in shared knowledge and relevant context','Their documents are shared with you']},
       {q:'Which is true about Search vs Assistant?', correct:0,
