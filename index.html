@@ -296,7 +296,7 @@ const COURSE = {
       {t:'h', html:'Power features'},
       {t:'acc', items:[
         {head:'Filters & facets', body:'<p>Narrow by recency, author, document type, or data source to go from a huge result set to something targeted fast.</p>'},
-        {head:'Pinning', body:'<p>Pin a document so the official version consistently surfaces first for a given search term.</p>'}
+        {head:'Pinning', body:'<p>A pin boosts a chosen item to the top of search results for search terms you pick, so the official version surfaces first. When you create a pin you choose who it applies to: <strong>only you</strong>, or <strong>your teammates</strong> if your organization allows shared pins.</p><p>Pinning only changes where something ranks in search. It does not edit the document, change who is allowed to see it, or mark it as reviewed or up to date.</p>'}
       ]},
       {t:'callout', v:'tip', ct:'✅ When to use Search vs Chat', html:"When you want a <em>list of results</em> to filter through, Search is usually better. When you want a synthesized <em>answer</em>, use Assistant (next module)."},
       {t:'kc', q:'What do Search filters and facets help you do?', correct:1,
@@ -336,15 +336,23 @@ const COURSE = {
     { id:'m5', kicker:'Module 5', title:'Feedback & Next Steps', blocks:[
       {t:'h', html:'Give feedback — it matters'},
       {t:'p', html:"Every Assistant response has <strong>👍 / 👎</strong> buttons. Use them. It's the single most impactful thing you can do to help improve Glean for your organization. If something's off, thumbs-down with detail."},
-      {t:'callout', v:'info', ct:'What happens with feedback?', html:"It's product feedback to Glean's team — it does <em>not</em> train a model on your company's data."},
+      {t:'callout', v:'info', ct:'What happens with feedback?', html:"Two things. It goes to Glean, where it is used for review and troubleshooting, and it is routed to the EDC Help Desk as a ticket so the team here can follow up. It is <em>not</em> used to train a model on EDC's data."},
+      {t:'p', html:"<strong>What gets included when you submit it:</strong>"},
+      {t:'ul', items:[
+        'Your 👍 or 👎 rating',
+        'Any reason you select from the list',
+        'Anything you type in the comment box',
+        'The related chat context, meaning the conversation that response came from'
+      ]},
+      {t:'callout', v:'warning', ct:'⚠️ Worth knowing before you click', html:"Because the conversation travels with the rating, giving feedback on a chat means you are sharing that chat thread with the Help Desk. That is what makes the feedback useful, since they can see what actually went wrong. If a conversation contains something you would not put in a Help Desk ticket, email the Help Desk to describe the problem instead of submitting feedback on that response."},
       {t:'h', html:'Where to get help'},
       {t:'grid', items:[
         {ic:'🎫', h:'EDC Help Desk', p:'Questions or issues? Email HelpDesk@edc.org or call 617-618-2222.'},
-        {ic:'🧑‍🤝‍🧑', h:'AI Community of Practice', p:'Connect with other EDC Glean users in the AI COP group.'},
+        {ic:'🧑‍🤝‍🧑', h:'AI Community of Practice', p:'Connect with other EDC Glean users in the <a href="https://engage.cloud.microsoft/main/org/edc.org/groups/eyJfdHlwZSI6Ikdyb3VwIiwiaWQiOiIyMjc4MjU2ODAzODQifQ" target="_blank" rel="noopener">AI Community of Practice</a> group in Viva Engage.'},
         {ic:'📖', h:'docs.glean.com', p:'Official Glean help docs for end users.'}
       ]},
       {t:'h', html:'The one habit that matters most'},
-      {t:'callout', v:'tip', ct:'✨ Try Gleaning it first', html:"Next time you have a work question, make Glean your first stop before Teams or email. That single habit is where the value compounds."},
+      {t:'callout', v:'tip', ct:'✨ Try Gleaning it first', html:"Next time you have a work question, make Glean your first stop before Teams or email. That single habit is where the value compounds.<br><br>Think of it as a learning habit, not a rule that AI is always the answer. Starting with Glean is how you build a real feel for what it is good at and where it falls short. Once you have that feel, use your judgment: if a task is faster or better done without AI, do it without AI. EDC's responsible use guidance still applies."},
       {t:'p', html:"When you're ready, take the short assessment to complete the module."}
     ]}
   ],
@@ -356,8 +364,8 @@ const COURSE = {
         options:['A cloud storage solution',"Work AI that connects to your company's knowledge",'A video conferencing platform','An email marketing tool']},
       {q:'What is the Enterprise Knowledge Graph?', correct:2,
         options:['A visualization tool for org charts','A database that stores company passwords',"Glean's system for understanding relationships between content, people, and activity",'A social network for employees']},
-      {q:'How many out-of-the-box connectors does Glean support?', correct:3,
-        options:['10+','25+','50+','100+']},
+      {q:'When you give a Glean Assistant response a 👍 or 👎, what happens?', correct:2,
+        options:['Nothing, the buttons are decorative','The response is permanently deleted','Your rating, any comment you add, and the related chat context are shared for review, and a Help Desk ticket is created','Glean immediately retrains its AI model on EDC data']},
       {q:'What does the Personal Graph do?', correct:0,
         options:['Personalizes your experience based on your work and collaborations','Shows your public profile to the company','Tracks your productivity metrics','Gives you personal file storage']},
       {q:'When you tag a person in Glean Assistant, what happens?', correct:2,
